@@ -6,6 +6,8 @@ const userAuth = async (req, res, next) => {
  // const cookies = req.cookies;
  //or we just write 
  try{
+
+  // reading token from cookies
   const {token} = req.cookies;
   if(!token){
     return res.status(401).send("login to access this resource");
